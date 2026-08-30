@@ -23,3 +23,4 @@ PaintPallet.registerModID(MODID);
 
 ## Where to Go Next
 - [Registeries](https://github.com/Neoloxal/PaintPalletLib/wiki/Registries)
+- [Utlities](https://github.com/Neoloxal/PaintPalletLib/wiki/Utilities)
