@@ -18,16 +18,16 @@ public class ModItems extends ItemRegistrar {
 ~~~
 2. Create your items class.
 ~~~java
-@Mod(PaintPalletExampleMod.MODID)
-public class PaintPalletExampleMod {
-    public static final String MODID = "paint_pallet_example_mod";
+@Mod(PaintPaletteExampleMod.MODID)
+public class PaintPaletteExampleMod {
+    public static final String MODID = "paint_palette_example_mod";
     private static final Logger LOGGER = LogUtils.getLogger();
 
     private static final ItemRegistrar MOD_ITEMS = new ModItems(MODID);
 ~~~
 and then in your mod constructor:
 ~~~java
-public PaintPalletExampleMod(IEventBus modEventBus, ModContainer modContainer) {
+public PaintPaletteExampleMod(IEventBus modEventBus, ModContainer modContainer) {
     MOD_ITEMS.register(modEventBus);
 }
 ~~~
@@ -57,9 +57,9 @@ public class ModBlocks extends BlockRegistrar {
 ~~~
 2. Create your blocks class.
 ~~~java
-@Mod(PaintPalletExampleMod.MODID)
-public class PaintPalletExampleMod {
-    public static final String MODID = "paint_pallet_example_mod";
+@Mod(PaintPaletteExampleMod.MODID)
+public class PaintPaletteExampleMod {
+    public static final String MODID = "paint_palette_example_mod";
     private static final Logger LOGGER = LogUtils.getLogger();
 
     private static final ItemRegistrar MOD_ITEMS = new ModItems(MODID);
@@ -67,7 +67,7 @@ public class PaintPalletExampleMod {
 ~~~
 and then in your mod constructor:
 ~~~java
-public PaintPalletTest(IEventBus modEventBus, ModContainer modContainer) {
+public PaintPaletteExampleMod(IEventBus modEventBus, ModContainer modContainer) {
     MOD_ITEMS.register(modEventBus);
     MOD_BLOCKS.register(modEventBus);
 }
