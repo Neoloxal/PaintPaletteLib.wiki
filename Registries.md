@@ -35,9 +35,9 @@ public PaintPalletExampleMod(IEventBus modEventBus, ModContainer modContainer) {
 You can place these methods in your `registerItems()` method.
 |                 Method                 |                         Function                          |
 | -------------------------------------- | --------------------------------------------------------- |
-|       `basicItem(name, supplier)`      |                  Returns a Deferred Item                  |
-|      `funnyStick(name, supplier)`      |        Returns a Deferred Item of type FunnyStick         |
-| `conditionalItem(name, supplier, run)` | Returns an optional of type Deferred Item if run is true. |
+|       `basicItem(name, supplier)`      |                  Returns a `DeferredItem<T extends Item>`                  |
+|      `funnyStick(name, supplier)`      |        Returns a `<DeferredItem<T extends FunnyStick>>`         |
+| `conditionalItem(name, supplier, run)` | Returns an `Optional<DeferredItem<T extends Item>>` if `run` is true. |
 
 # Block Registrar
 ## Creating the Registry
@@ -76,5 +76,5 @@ public PaintPalletTest(IEventBus modEventBus, ModContainer modContainer) {
 You can place the following methods in your `registerBlocks()` method.
 | Method | Function |
 | ------ | -------- |
-| `basicBlock(name, supplier, registerItem = true)` | Returns a Deferred Block with an item if register item is true. |
-| `conditionalBlock(run, name, supplier, registerItem = true)` | Returns an optional Deferred Block with an item if register item is true, the optional will be true if run is true. |
+| `basicBlock(name, supplier, registerItem = true)` | Returns a `DeferredBlock<T extends Block>` with an item if register item is true. |
+| `conditionalBlock(run, name, supplier, registerItem = true)` | Returns an `Optional<DeferredBlock<T extends Block>>` with an item if `registerItem` is true, the optional will be empty if `run` is false. |
