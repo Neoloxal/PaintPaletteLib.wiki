@@ -1,4 +1,4 @@
-[![](https://jitpack.io/v/Neoloxal/PaintPalletLib.svg)](https://jitpack.io/#Neoloxal/PaintPalletLib)
+[![](https://jitpack.io/v/Neoloxal/PaintPaletteLib.svg)](https://jitpack.io/#Neoloxal/PaintPaletteLib)
 
 Welcome to the Paint Pallet wiki! Here is a quick guide to installing the dependency:
 
@@ -13,7 +13,7 @@ maven {
 ~~~
 2. In `dependencies` add:
 ~~~gradle
-implementation 'com.github.Neoloxal:PaintPalletLib:ALPHA' // ALPHA is the tag of the release
+implementation 'com.github.Neoloxal:PaintPaletteLib:ALPHA' // ALPHA is the tag of the release
 ~~~
 ## Setup
 In your mod constructor class add:
@@ -22,5 +22,5 @@ PaintPalette.registerModID(MODID);
 ~~~
 
 ## Where to Go Next
-- [Registeries](https://github.com/Neoloxal/PaintPalletLib/wiki/Registries)
-- [Utlities](https://github.com/Neoloxal/PaintPalletLib/wiki/Utilities)
+- [Registeries](https://github.com/Neoloxal/PaintPaletteLib/wiki/Registries)
+- [Utlities](https://github.com/Neoloxal/PaintPaletteLib/wiki/Utilities)
