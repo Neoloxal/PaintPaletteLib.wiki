@@ -18,7 +18,7 @@ implementation 'com.github.Neoloxal:PaintPalletLib:ALPHA' // ALPHA is the tag of
 ## Setup
 In your mod constructor class add:
 ~~~java
-PaintPallet.registerModID(MODID);
+PaintPalette.registerModID(MODID);
 ~~~
 
 ## Where to Go Next
