@@ -1,19 +1,23 @@
 Welcome to the Paint Pallet wiki! Here is a quick guide to installing the dependency:
 
-# Installation
-settings.gradle at end of repositories
+# Getting Started
+## Adding the dependency
+1. In `build.gradle` inside of `repositories` add:
 ~~~gradle
-dependencyResolutionManagement {
-		repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
-		repositories {
-			mavenCentral()
-			maven { url 'https://jitpack.io' }
-		}
-	}
+maven {
+    name = "jitpack"
+    url = "https://jitpack.io"
+}
 ~~~
-and then add the dependency
+2. In `dependencies` add:
 ~~~gradle
-dependencies {
-	        implementation 'com.github.Neoloxal:PaintPalletLib:Tag'
-	}
+implementation 'com.github.Neoloxal:PaintPalletLib:ALPHA' // ALPHA is the tag of the release
 ~~~
+## Setup
+In your mod constructor class add:
+~~~java
+PaintPallet.registerModID(MODID);
+~~~
+
+## Where to Go Next
+- [Registeries](https://github.com/Neoloxal/PaintPalletLib/wiki/Registries)
