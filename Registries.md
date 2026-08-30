@@ -1,0 +1,80 @@
+This library adds two basic registries.
+
+# Item Registrar
+## Creating the Registry
+1. Create a new child class of `ItemRegistrar`.
+~~~java
+public class ModItems extends ItemRegistrar {
+    // You can replace mod with your modid.
+    public ModItems(String modid) {
+        super(modid);
+    }
+
+    @Override
+    protected void registerItems() {
+        // register your items here.
+    }
+}
+~~~
+2. Create your items class.
+~~~java
+@Mod(PaintPalletExampleMod.MODID)
+public class PaintPalletExampleMod {
+    public static final String MODID = "paint_pallet_test";
+    private static final Logger LOGGER = LogUtils.getLogger();
+
+    private static final ItemRegistrar MOD_ITEMS = new ModItems(MODID);
+~~~
+and then in your mod constructor:
+~~~java
+public PaintPalletExampleMod(IEventBus modEventBus, ModContainer modContainer) {
+    MOD_ITEMS.register(modEventBus);
+}
+~~~
+## Registering Items
+You can place these methods in your `registerItems()` method.
+|                 Method                 |                         Function                          |
+| -------------------------------------- | --------------------------------------------------------- |
+|       `basicItem(name, supplier)`      |                  Returns a Deferred Item                  |
+|      `funnyStick(name, supplier)`      |        Returns a Deferred Item of type FunnyStick         |
+| `conditionalItem(name, supplier, run)` | Returns an optional of type Deferred Item if run is true. |
+
+# Block Registrar
+## Creating the Registry
+1. Create a new child class of `BlockRegistrar`.
+~~~java
+public class ModBlocks extends BlockRegistrar {
+    protected ModBlocks(String modid, ItemRegistrar itemRegistrar) {
+        // You can replace these with your existing values.
+        super(modid, itemRegistrar);
+    }
+
+    @Override
+    protected void registerBlocks() {
+        
+    }
+}
+~~~
+2. Create your blocks class.
+~~~java
+@Mod(PaintPalletExampleMod.MODID)
+public class PaintPalletExampleMod {
+    public static final String MODID = "paint_pallet_test";
+    private static final Logger LOGGER = LogUtils.getLogger();
+
+    private static final ItemRegistrar MOD_ITEMS = new ModItems(MODID);
+    private static final BlockRegistrar MOD_BLOCKS = new ModBlocks(MODID, MOD_ITEMS);
+~~~
+and then in your mod constructor:
+~~~java
+public PaintPalletTest(IEventBus modEventBus, ModContainer modContainer) {
+    MOD_ITEMS.register(modEventBus);
+    MOD_BLOCKS.register(modEventBus);
+}
+~~~
+## Registering Blocks
+You can place the following methods in your `registerBlocks()` method.
+| Method | Function |
+| ------ | -------- |
+| `basicBlock(name, supplier, registerItem = true)` | Returns a Deferred Block with an item if register item is true. |
+| `conditionalBlock(run, name, supplier, registerItem = true)` | Returns an optional Deferred Block with an item if register item is true, the optional will be true if run is true. |
