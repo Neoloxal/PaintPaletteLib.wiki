@@ -20,7 +20,7 @@ public class ModItems extends ItemRegistrar {
 ~~~java
 @Mod(PaintPalletExampleMod.MODID)
 public class PaintPalletExampleMod {
-    public static final String MODID = "paint_pallet_test";
+    public static final String MODID = "paint_pallet_example_mod";
     private static final Logger LOGGER = LogUtils.getLogger();
 
     private static final ItemRegistrar MOD_ITEMS = new ModItems(MODID);
@@ -59,7 +59,7 @@ public class ModBlocks extends BlockRegistrar {
 ~~~java
 @Mod(PaintPalletExampleMod.MODID)
 public class PaintPalletExampleMod {
-    public static final String MODID = "paint_pallet_test";
+    public static final String MODID = "paint_pallet_example_mod";
     private static final Logger LOGGER = LogUtils.getLogger();
 
     private static final ItemRegistrar MOD_ITEMS = new ModItems(MODID);
