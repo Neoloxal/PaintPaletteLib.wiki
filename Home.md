@@ -1,3 +1,5 @@
+[![](https://jitpack.io/v/Neoloxal/PaintPalletLib.svg)](https://jitpack.io/#Neoloxal/PaintPalletLib)
+
 Welcome to the Paint Pallet wiki! Here is a quick guide to installing the dependency:
 
 # Getting Started
