@@ -13,7 +13,7 @@ maven {
 ~~~
 2. In `dependencies` add:
 ~~~gradle
-implementation 'com.github.Neoloxal:PaintPaletteLib:VERSION' // Replace VERSION with release e.g. v0.1.1
+implementation "com.github.Neoloxal:PaintPaletteLib:v{palette_version}"
 ~~~
 ## Setup
 In your mod constructor class add:
