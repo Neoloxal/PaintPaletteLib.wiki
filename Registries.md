@@ -44,7 +44,7 @@ You can place these methods in your `registerItems()` method.
 1. Create a new child class of `BlockRegistrar`.
 ~~~java
 public class ModBlocks extends BlockRegistrar {
-    protected ModBlocks(String modid, ItemRegistrar itemRegistrar) {
+    public ModBlocks(String modid, ItemRegistrar itemRegistrar) {
         // You can replace these with your existing values.
         super(modid, itemRegistrar);
     }
