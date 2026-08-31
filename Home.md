@@ -18,7 +18,7 @@ implementation 'com.github.Neoloxal:PaintPaletteLib:VERSION' // Replace VERSION 
 ## Setup
 In your mod constructor class add:
 ~~~java
-PaintPalette.registerModID(MODID);
+PaintPalette.registerMod(MODID, modEventBus);
 ~~~
 
 ## Where to Go Next
