@@ -18,7 +18,7 @@ implementation "com.github.Neoloxal:PaintPaletteLib:v{palette_version}"
 ## Setup
 In your mod constructor class add:
 ~~~java
-PaintPalette.enableTestItems = false; // Disabled test items.
+PaintPalette.enableDemoContent = false; // Disable demo content.
 PaintPalette.registerMod(MODID, modEventBus); // Registers the mod in Paint Palette
 ~~~
 
