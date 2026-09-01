@@ -53,7 +53,7 @@ public class ModBlocks extends BlockRegistrar {
 
     @Override
     protected void registerBlocks() {
-        
+        // Register your blocks here.
     }
 }
 ~~~
