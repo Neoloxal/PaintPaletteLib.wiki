@@ -38,6 +38,8 @@ You can place these methods in your `registerItems()` method.
 |       `basicItem(name, supplier)`      |                  Returns a `DeferredItem<T extends Item>`                  |
 |      `funnyStick(name, supplier)`      |        Returns a `<DeferredItem<T extends FunnyStick>>`         |
 | `conditionalItem(name, supplier, run)` | Returns an `Optional<DeferredItem<T extends Item>>` if `run` is true. |
+## Accessing Registered Items
+To access your registered item call, `getItem(name)` where the name is the name you registered the item with.
 
 # Block Registrar
 ## Creating the Registry
@@ -78,3 +80,5 @@ You can place the following methods in your `registerBlocks()` method.
 | ------ | -------- |
 | `basicBlock(name, supplier, registerItem = true)` | Returns a `DeferredBlock<T extends Block>` with an item if register item is true. |
 | `conditionalBlock(run, name, supplier, registerItem = true)` | Returns an `Optional<DeferredBlock<T extends Block>>` with an item if `registerItem` is true, the optional will be empty if `run` is false. |
+## Accessing Registered Blocks
+To access your registered block, call `getBlock(name)` where the name is the name you registered the item with.
