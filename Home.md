@@ -24,4 +24,5 @@ Palette.registerMod(MODID, modEventBus); // Registers the mod in Paint Palette
 
 ## Where to Go Next
 - [Registeries](https://github.com/Neoloxal/PaintPaletteLib/wiki/Registries)
+- [Datagen](https://github.com/Neoloxal/PaintPaletteLib/wiki/Datagen)
 - [Utlities](https://github.com/Neoloxal/PaintPaletteLib/wiki/Utilities)
