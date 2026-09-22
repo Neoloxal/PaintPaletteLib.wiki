@@ -4,7 +4,7 @@ Welcome to the Paint Pallet wiki! This wiki is very out dated as of 09-21-2026
 
 Here is a quick guide to installing the dependency:
 
-# Getting Started
+# Getting Started.
 ## Adding the dependency
 1. In `build.gradle` inside of `repositories` add:
 ~~~gradle
